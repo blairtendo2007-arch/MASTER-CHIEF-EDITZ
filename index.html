@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Video Showcase</title>
+
+<style>
+body{
+background:#0f0f0f;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+
+h1{
+margin-top:20px;
+}
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:20px;
+}
+
+.video-card{
+background:#1c1c1c;
+padding:10px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.video-card:hover{
+transform:scale(1.05);
+}
+
+video{
+width:300px;
+border-radius:8px;
+}
+#bgvideo{
+position:fixed;
+right:0;
+bottom:0;
+min-width:100%;
+min-height:100%;
+z-index:-1;
+object-fit:cover;
+}
+
+body{
+background:none;
+color:black;
+font-family:Arial;
+text-align:center;
+}
+
+</style>
+</head>
+
+
+
+<video autoplay muted loop 
+id="bgvideo">
+<source src="background.mp4"
+type="video/mp4">
+</video>
+
+<h1>🎬 MASTER CHIEF EDITZ🎬</h1>
+<p>🎬MASTER CHIEF EDITZ🎬
+Am Blair AKA chief mlbb content creator and gamer looking forward to providing you with the best entertainment and sharing my talents to the world
+Therefore enjoy my videos </p>
+
+<div class="gallery">
+
+<div class="video-card">
+<video controls>
+<source src="video1.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="video-card">
+<video controls>
+<source src="video2.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="video-card">
+<video controls>
+<source src="video3.mp4" type="video/mp4">
+</video>
+</div>
+
+</div>
+<form method=post action="script_url">  "Wake to reality nothing goes as planned in the accursed world" is the address of the script
+
+</body>
+</html>
